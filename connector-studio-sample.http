@@ -1,0 +1,6 @@
+@connector_studio_sample_HostAddress = http://localhost:5288
+
+GET {{connector_studio_sample_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
